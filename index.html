@@ -1,22 +1,7 @@
 <html>
 	<head>
 		<title>	Even Odd Finder App </title>
-		<style>
-			*{
-				text-align:center;
-				font-size:50px;
-			}
-			body{
-				background-color:azure;
-			}
-			h1 {	
-				background-color:black;
-				color:white;	
-				border-radius:20px;	
-				width: 70%;
-				margin:auto;
-			}			
-		</style>
+		<link rel="stylesheet" href="style.css">
 		
 	</head>
 	<body>
@@ -30,29 +15,7 @@
 
 		<h2 id="msg" /> 
 	
-	<script>
-		function find(){
-			event.preventDefault();
-			let num = document.getElementById("num");
-			let msg = document.getElementById("msg");
-			
-			if(num.value === "") {
-				alert("Please enter Integer!");
-				msg.innerHTML = "";
-				num.focus();
-				return;
-			}
-				
-			let n = parseInt(num.value);
-			if( n%2 === 0) {
-				msg.innerHTML = "Even";
-			}
-			else {
-				msg.innerHTML = "Odd";
-			}
-		}
-	
-	</script>	
+	<script src="script.js"></script>	
 	</body>
 
 
